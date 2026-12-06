@@ -7,7 +7,7 @@ It's built from a frame-by-frame study of **59 real launch films**: product laun
 ## Install
 
 ```bash
-git clone https://github.com/uxmohamed/launch-film ~/.claude/skills/launch-film
+git clone https://github.com/heyhassn/launch-film ~/.claude/skills/launch-film
 ```
 
 ## Use
